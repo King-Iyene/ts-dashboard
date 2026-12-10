@@ -1,6 +1,6 @@
 {
-  "name": "otherside-claude",
-  "description": "Otherside Transformation team tools for Claude: the TS board, Notion and GoHighLevel in one install.",
+  "name": "ts-dashboard",
+  "description": "Otherside TS Dashboard: the TS board, Notion and GoHighLevel in one install.",
   "owner": { "name": "Otherside" },
   "plugins": [
     {

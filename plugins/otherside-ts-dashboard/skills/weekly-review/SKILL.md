@@ -5,7 +5,7 @@ description: Weekly review of the Transformation board - scorecard, who is at ri
 
 # Weekly review
 
-1. Load the `otherside-ts-board:rules` skill.
+1. Load the `otherside-ts-dashboard:rules` skill.
 2. `scorecard` for the week (and `compare_weeks` against the previous week).
 3. `at_risk` and `missed_streak`; for each flagged man, `get_man` if detail is needed.
 4. `missing_submissions` for the client and coach forms, grouped by coach.

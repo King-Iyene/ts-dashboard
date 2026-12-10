@@ -4,8 +4,8 @@
   "owner": { "name": "Otherside" },
   "plugins": [
     {
-      "name": "otherside-ts-board",
-      "source": "./plugins/otherside-ts-board",
+      "name": "otherside-ts-dashboard",
+      "source": "./plugins/otherside-ts-dashboard",
       "description": "Ask about any active man, read the scorecard, record All Men's call attendance, edit strikes/status in Notion (your own login) and search contacts in GoHighLevel."
     }
   ]

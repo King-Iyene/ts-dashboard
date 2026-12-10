@@ -6,7 +6,7 @@ Claude Code:
 
 ```
 /plugin marketplace add King-Iyene/ts-dashboard
-/plugin install otherside-ts-board@ts-dashboard
+/plugin install otherside-ts-dashboard@ts-dashboard
 ```
 
 Then connect each connector once (board password + name; your own Notion login; your own GoHighLevel login). Contains only connector links, no passwords.

@@ -5,7 +5,7 @@ description: Record who attended the All Men's call for a week (paste the Zoom a
 
 # Record All Men's call attendance
 
-1. Load the `otherside-ts-board:rules` skill.
+1. Load the `otherside-ts-dashboard:rules` skill.
 2. Work out the week (Monday to Sunday, New York time). Ask if unclear.
 3. Call `record_all_mens_call` with the attendee names (or one man with `set_man_attendance`) **without** `confirm`. It matches names to the roster and returns matched / ambiguous / unmatched.
 4. Show the person the preview: who matched whom (flag guesses such as nicknames), anything ambiguous or unmatched, and how many attended vs absent. Ask them to fix ambiguous/unmatched names.

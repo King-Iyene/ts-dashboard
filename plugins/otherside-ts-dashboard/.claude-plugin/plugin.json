@@ -1,9 +1,9 @@
 {
-  "name": "otherside-ts-board",
-  "version": "1.2.0",
+  "name": "otherside-ts-dashboard",
+  "version": "1.3.0",
   "description": "Ask about any man, read the scorecard, record All Men's call attendance, edit strikes and status in Notion (your own login) and look people up in GoHighLevel.",
   "author": {
     "name": "Otherside"
   },
-  "displayName": "Otherside TS Board"
+  "displayName": "Otherside TS Dashboard"
 }

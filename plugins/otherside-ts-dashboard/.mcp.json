@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "otherside-ts-board": {
+    "otherside-ts-dashboard": {
       "type": "http",
       "url": "https://board.joinotherside.com/api/mcp"
     },

@@ -1,0 +1,6 @@
+{
+  "name": "otherside-ts-board",
+  "version": "1.1.0",
+  "description": "Otherside Transformation Specialist board: ask about any active man, read the scorecard, record All Men's call attendance from a Zoom list, edit strikes/status in Notion (your own login) and look people up in GoHighLevel.",
+  "author": { "name": "Otherside" }
+}
